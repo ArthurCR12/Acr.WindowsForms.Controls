@@ -16,12 +16,13 @@ namespace AcrFormsTest
 
         private void acr_ButtonSk1_Click(object sender, EventArgs e)
         {
+
+            Acr_ToastSk.Show("No Form!", "Titulo", ToastType.Info, this);
             Acr_ToastSk.Show("Hello, World!");
             Acr_ToastSk.Show("Hello, World!", "Titulo");
             Acr_ToastSk.Show("Hello, World!", "Titulo", ToastType.Success);
             Acr_ToastSk.Show("Hello, World!", "Titulo", ToastType.Error);
             Acr_ToastSk.Show("Hello, World!", "Titulo", ToastType.Warning);
-            Acr_ToastSk.Show("Hello, World!", "Titulo", ToastType.Info, this);
         }
     }
 }

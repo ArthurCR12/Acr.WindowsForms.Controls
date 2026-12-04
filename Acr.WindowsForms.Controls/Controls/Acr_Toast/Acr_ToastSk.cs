@@ -74,14 +74,29 @@ public static class Acr_ToastSk
         ShowCore(options);
     }
 
-    public static void Show(string message, string? title = null, ToastType type = ToastType.Info,
-        Control? owner = null, int? durationMs = null, ToastPosition? position = null,
-        ToastTarget? target = null, string? iconSvg = null)
+    public static void Show(string message, string? title = null,
+    ToastType type = ToastType.Info,
+    Control? owner = null,
+    int? durationMs = null,
+    ToastPosition? position = null,
+    ToastTarget? target = null,
+    string? iconSvg = null)
     {
-        var o = new ToastOptions { Message = message, Title = title, Type = type, Owner = owner, IconSvg = iconSvg };
+        var o = new ToastOptions
+        {
+            Message = message,
+            Title = title,
+            Type = type,
+            Owner = owner,
+            IconSvg = iconSvg,
+            Target = target ?? (owner is not null
+                ? ToastTarget.Form
+                : DefaultTarget)
+        };
+
         if (durationMs.HasValue) o.DurationMs = durationMs.Value;
         if (position.HasValue) o.Position = position.Value;
-        if (target.HasValue) o.Target = target.Value;
+
         Show(o);
     }
 
