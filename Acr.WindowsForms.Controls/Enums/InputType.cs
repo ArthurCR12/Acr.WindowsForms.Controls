@@ -1,10 +1,10 @@
 ﻿namespace Acr.WindowsForms.Controls.Enums;
 
-public enum TextboxtInputType
+public enum InputType
 {
-    All,
+    Any,
     Integer,
     Decimal,
-    Letter,
+    Letters,
     Alphanumeric,
 }

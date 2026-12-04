@@ -13,7 +13,7 @@ public partial class AcrTextBox : TextBox, IAcrValidatableControl
 
     private Label? _titleLabel;
 
-    private TextboxtInputType _inputType = TextboxtInputType.All;
+    private InputType _inputType = InputType.Any;
     private EControlState _controlState = EControlState.Normal;
 
     private bool _labelTitle = false;
@@ -43,7 +43,7 @@ public partial class AcrTextBox : TextBox, IAcrValidatableControl
     [Description("Define the allowed input type.")]
     [Browsable(true)]
     [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
-    public TextboxtInputType InputType
+    public InputType InputType
     {
         get => _inputType;
         set => _inputType = value;

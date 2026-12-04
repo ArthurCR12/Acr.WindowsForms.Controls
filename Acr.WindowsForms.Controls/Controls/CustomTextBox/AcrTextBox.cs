@@ -79,7 +79,7 @@ public partial class AcrTextBox : TextBox, IAcrValidatableControl, IAcrBaseContr
 
     private bool IsKeyValidForInputType(char c)
     {
-        if (_inputType == TextboxtInputType.All) return true;
+        if (_inputType == InputType.Any) return true;
         if (_validateAsDate) return true;
 
         bool isControl = char.IsControl(c);
@@ -91,19 +91,19 @@ public partial class AcrTextBox : TextBox, IAcrValidatableControl, IAcrBaseContr
 
         switch (_inputType)
         {
-            case TextboxtInputType.Integer:
+            case InputType.Integer:
                 return isControl || isDigit;
 
-            case TextboxtInputType.Decimal:
+            case InputType.Decimal:
                 if (isControl || isDigit) return true;
                 if (c == decimalSeparator && !Text.Contains(decimalSeparator)) return true;
 
                 return false;
 
-            case TextboxtInputType.Letter:
+            case InputType.Letters:
                 return isControl || isLetter || isWhiteSpace;
 
-            case TextboxtInputType.Alphanumeric:
+            case InputType.Alphanumeric:
                 return isControl || isLetter || isDigit || isWhiteSpace;
 
             default:

@@ -43,7 +43,7 @@ namespace Acr.WindowsForms.Controls.Controls
             txt_Search.Dock = DockStyle.Top;
             txt_Search.Font = new Font("Segoe UI Semibold", 11F, FontStyle.Bold);
             txt_Search.ForeColor = Color.FromArgb(50, 50, 50);
-            txt_Search.InputType = Enums.TextboxtInputType.All;
+            txt_Search.InputType = Enums.InputType.Any;
             txt_Search.LabelTitle = true;
             txt_Search.LabelTitleText = "";
             txt_Search.Location = new Point(0, 0);
