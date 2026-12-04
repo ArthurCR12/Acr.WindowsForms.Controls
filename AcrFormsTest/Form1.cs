@@ -1,4 +1,5 @@
 using Acr.WindowsForms.Controls.Controls.Acr_Badge;
+using Acr.WindowsForms.Controls.Controls.Acr_DataGrid;
 using Acr.WindowsForms.Controls.Controls.Acr_Toast;
 
 namespace AcrFormsTest
@@ -50,6 +51,7 @@ namespace AcrFormsTest
             acr_MultiSelectSk1.DataSource = categorias;
             acr_MultiSelectSk1.DisplayMember = nameof(Categoria.Nome); // texto mostrado
             acr_MultiSelectSk1.ValueMember = nameof(Categoria.Id);     // valor que você lê depois
+            acr_DataGridSk1.DataSource = categorias;
         }
 
         private void acr_MultiSelectSk1_SelectionChanged(object sender, EventArgs e)

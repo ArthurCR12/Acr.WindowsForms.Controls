@@ -37,12 +37,13 @@ namespace AcrFormsTest
             acr_CardSk1 = new Acr.WindowsForms.Controls.Controls.Acr_Card.Acr_CardSk();
             acr_CardSk2 = new Acr.WindowsForms.Controls.Controls.Acr_Card.Acr_CardSk();
             acr_BadgeSk1 = new Acr.WindowsForms.Controls.Controls.Acr_Badge.Acr_BadgeSk();
+            acr_DataGridSk1 = new Acr.WindowsForms.Controls.Controls.Acr_DataGrid.Acr_DataGridSk();
             SuspendLayout();
             // 
             // acr_ButtonSk1
             // 
             acr_ButtonSk1.Font = new Font("Segoe UI", 9.5F);
-            acr_ButtonSk1.Location = new Point(218, 28);
+            acr_ButtonSk1.Location = new Point(449, 12);
             acr_ButtonSk1.Name = "acr_ButtonSk1";
             acr_ButtonSk1.Size = new Size(120, 38);
             acr_ButtonSk1.TabIndex = 0;
@@ -51,7 +52,7 @@ namespace AcrFormsTest
             // 
             // acr_TextBoxSk1
             // 
-            acr_TextBoxSk1.Location = new Point(218, 72);
+            acr_TextBoxSk1.Location = new Point(449, 56);
             acr_TextBoxSk1.Name = "acr_TextBoxSk1";
             acr_TextBoxSk1.OnEnterBackColor = Color.FromArgb(233, 239, 253);
             acr_TextBoxSk1.Size = new Size(150, 30);
@@ -62,7 +63,7 @@ namespace AcrFormsTest
             // acr_MultiSelectSk1
             // 
             acr_MultiSelectSk1.Font = new Font("Segoe UI", 9.5F);
-            acr_MultiSelectSk1.Location = new Point(218, 108);
+            acr_MultiSelectSk1.Location = new Point(449, 92);
             acr_MultiSelectSk1.MinimumSize = new Size(120, 38);
             acr_MultiSelectSk1.Name = "acr_MultiSelectSk1";
             acr_MultiSelectSk1.Size = new Size(260, 42);
@@ -74,7 +75,7 @@ namespace AcrFormsTest
             // 
             Lbl_Multi.AutoSize = true;
             Lbl_Multi.Font = new Font("Segoe UI", 14F);
-            Lbl_Multi.Location = new Point(496, 125);
+            Lbl_Multi.Location = new Point(727, 109);
             Lbl_Multi.Name = "Lbl_Multi";
             Lbl_Multi.Size = new Size(63, 25);
             Lbl_Multi.TabIndex = 3;
@@ -90,7 +91,7 @@ namespace AcrFormsTest
             acr_CardSk1.Font = new Font("Segoe UI", 12F);
             acr_CardSk1.ForeColor = Color.FromArgb(15, 23, 42);
             acr_CardSk1.Hoverable = true;
-            acr_CardSk1.Location = new Point(191, 301);
+            acr_CardSk1.Location = new Point(449, 501);
             acr_CardSk1.Name = "acr_CardSk1";
             acr_CardSk1.ShadowColor = Color.Red;
             acr_CardSk1.ShadowSize = 10;
@@ -111,7 +112,7 @@ namespace AcrFormsTest
             acr_CardSk2.CardColor = Color.Navy;
             acr_CardSk2.Font = new Font("Segoe UI", 12F);
             acr_CardSk2.ForeColor = Color.FromArgb(15, 23, 42);
-            acr_CardSk2.Location = new Point(517, 301);
+            acr_CardSk2.Location = new Point(775, 501);
             acr_CardSk2.Name = "acr_CardSk2";
             acr_CardSk2.ShadowColor = Color.Red;
             acr_CardSk2.ShadowSize = 10;
@@ -129,7 +130,7 @@ namespace AcrFormsTest
             acr_BadgeSk1.Closable = true;
             acr_BadgeSk1.Font = new Font("Segoe UI", 8.5F);
             acr_BadgeSk1.IconSize = 25;
-            acr_BadgeSk1.Location = new Point(29, 80);
+            acr_BadgeSk1.Location = new Point(450, 140);
             acr_BadgeSk1.Name = "acr_BadgeSk1";
             acr_BadgeSk1.Size = new Size(149, 32);
             acr_BadgeSk1.Style = Acr.WindowsForms.Controls.Controls.Acr_Badge.BadgeStyle.Solid;
@@ -140,11 +141,22 @@ namespace AcrFormsTest
             acr_BadgeSk1.TextColor = Color.Yellow;
             acr_BadgeSk1.Variant = Acr.WindowsForms.Controls.Controls.Acr_Badge.BadgeVariant.Primary;
             // 
+            // acr_DataGridSk1
+            // 
+            acr_DataGridSk1.Font = new Font("Segoe UI", 9.5F);
+            acr_DataGridSk1.Location = new Point(12, 220);
+            acr_DataGridSk1.Name = "acr_DataGridSk1";
+            acr_DataGridSk1.Size = new Size(541, 275);
+            acr_DataGridSk1.TabIndex = 7;
+            acr_DataGridSk1.Text = "Categorias";
+            acr_DataGridSk1.ZebraRows = true;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(849, 493);
+            ClientSize = new Size(1107, 693);
+            Controls.Add(acr_DataGridSk1);
             Controls.Add(acr_BadgeSk1);
             Controls.Add(acr_CardSk2);
             Controls.Add(acr_CardSk1);
@@ -169,5 +181,6 @@ namespace AcrFormsTest
         private Acr.WindowsForms.Controls.Controls.Acr_Card.Acr_CardSk acr_CardSk1;
         private Acr.WindowsForms.Controls.Controls.Acr_Card.Acr_CardSk acr_CardSk2;
         private Acr.WindowsForms.Controls.Controls.Acr_Badge.Acr_BadgeSk acr_BadgeSk1;
+        private Acr.WindowsForms.Controls.Controls.Acr_DataGrid.Acr_DataGridSk acr_DataGridSk1;
     }
 }
